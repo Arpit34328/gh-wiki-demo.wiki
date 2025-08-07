@@ -63,11 +63,3 @@ A band of squirrels organized a talent show judged by pigeons. Benches updated t
 Elevators spoke fluent sarcasm. Blankets of fog covered misplaced Mondays. The concept of “normal” took a sabbatical.
 
 Coins flipped themselves. Alarm clocks practiced patience. Someone invented a new color but forgot to name it.
-
-Dreamcatchers tangled with reality. Spoons eloped with forks. Clouds tried stand-up comedy but got stage fright.
-
-Fences held grudges. Lampposts blinked Morse apologies. Sidewalks rehearsed poetry.
-
-Time hiccupped. Tea leaves formed constellations. Silence was the loudest thing.
-
-And so, everything and nothing happened, all at once, forever for now.
